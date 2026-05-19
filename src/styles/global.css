@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+{
+    margin : 0;
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif; 
+}
+
+
+body { 
+    background:pink; 
+    color: #111827; }
+
+.navbar {
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px; 
+    border-bottom: 1px solid #eeeeee; 
+    }
+
+.logo {
+     font-size: 24px; 
+     font-weight: bold;
+     }
+
+.nav-links {
+     display: flex; 
+     gap: 30px;
+      list-style: none; 
+    }
+
+.nav-links a { 
+    text-decoration: none; 
+    color: #111827; 
+    font-weight: 500;
+ }
+
+.nav-buttons {
+     display: flex; 
+     gap: 15px; 
+    }
+
+.btn-primary { 
+    background: rgb(25, 25, 70);
+     color: rgb(54, 139, 175); 
+     border: none; 
+     padding: 12px 22px;
+     border-radius: 8px; 
+     cursor: pointer; 
+    }
+
+.btn-outline {
+     background: white; 
+     border: 1px solid #dddddd;
+      padding: 12px 22px; 
+      border-radius: 8px;
+      cursor: pointer; 
+    }
+
+.hero {
+     text-align: center;
+      padding: 100px 20px;
+     }
+
+.hero-tag { 
+    color: #6b7280;
+     margin-bottom: 20px; 
+    }
+
+.hero h1 { 
+    font-size: 56px; 
+    font-weight: bold; 
+    line-height: 1.2;
+ }
+
+.hero-text { 
+    margin-top: 20px;
+    font-size: 18px;
+     color:#6b7280;; 
+     max-width: 700px;
+      margin-left: auto; 
+      margin-right: auto;
+     }
+
+.hero-buttons {
+    margin-top: 35px; 
+    display: flex; 
+    justify-content: center;
+     gap: 20px;
+     }
+.nav-btn {
+  padding: 8px 16px;
+  background-color:#ffffff; /* Example blue */
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.nav-btn:hover {
+  background-color: #74a5d5;
+}
+
+
+html {
+  scroll-behavior: smooth; /* enables smooth scrolling */
+}
+
+.section {
+  padding: 80px 20px;
+  min-height: 100vh; /* makes each section fill the screen */
+}
+
+/* Alternate backgrounds for sections */
+.section:nth-of-type(1) {
+  background-color: #f9f9f9; /* light gray */
+}
+
+.section:nth-of-type(2) {
+  background-color: #ffffff; /* white */
+}
+
+.section:nth-of-type(3) {
+  background-color: #eef6ff; /* soft blue */
+}
+
+.section:nth-of-type(4) {
+  background-color: #fdf2f2; /* soft pink */
+}
+
